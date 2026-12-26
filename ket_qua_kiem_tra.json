@@ -1,0 +1,70 @@
+{
+  "ket_qua": "KIEM TRA DU LIEU DAT",
+  "quy_trinh": 48,
+  "tang": {
+    "SP": 6,
+    "TP": 15,
+    "OP": 27
+  },
+  "muc": {
+    "1": 23,
+    "2": 3,
+    "4": 4,
+    "3": 18
+  },
+  "ma_nist": 174,
+  "lien_ket": 394,
+  "dac_diem": 31,
+  "nhom_moi_de_doa": 14,
+  "yeu_cau": 53,
+  "quy_trinh_lien_he": 34,
+  "ho_so": {
+    "A": {
+      "quy_trinh": 29,
+      "ma_nist": 119,
+      "yeu_cau": 36,
+      "co_ma": 36,
+      "tong_trong_so": 86,
+      "tong_dau": 98,
+      "tong_sau": 184,
+      "diem_dau": 1.14,
+      "diem_sau": 2.14
+    },
+    "B": {
+      "quy_trinh": 40,
+      "ma_nist": 148,
+      "yeu_cau": 44,
+      "co_ma": 44,
+      "tong_trong_so": 123,
+      "tong_dau": 265,
+      "tong_sau": 364,
+      "diem_dau": 2.154,
+      "diem_sau": 2.959
+    },
+    "C": {
+      "quy_trinh": 48,
+      "ma_nist": 174,
+      "yeu_cau": 53,
+      "co_ma": 53,
+      "tong_trong_so": 182,
+      "tong_dau": 547,
+      "tong_sau": 680,
+      "diem_dau": 3.005,
+      "diem_sau": 3.736
+    }
+  },
+  "B_them_DEV": {
+    "quy_trinh": 41,
+    "ma_nist": 152,
+    "yeu_cau": 48,
+    "co_ma": 48
+  },
+  "thu_bo_sung": {
+    "co_ma": 5,
+    "can_xet": 6,
+    "thieu": [
+      "CM-7(5)"
+    ]
+  },
+  "luu_y": "Dữ liệu giả lập và kiểm tra độ bao phủ danh mục; không xác nhận hiệu quả phòng thủ thực tế."
+}
